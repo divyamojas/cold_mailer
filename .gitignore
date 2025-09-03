@@ -1,0 +1,37 @@
+token.json
+credentials.json
+
+# Python cache/artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+.Python
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Office/Excel temp lock files
+.~lock*.xlsx#
+~$*.xlsx
+
+# Local paths or scratch
+/path
+
+# Logs
+*.log
